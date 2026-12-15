@@ -1,10 +1,3 @@
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfplan
-*.tfvars
-!*.tfvars.example
-backend.hcl
 .env
 .env.*
 !.env.example
